@@ -1,5 +1,4 @@
-# ApexPlanet-Task2
-A simple and responsive Task Planner web application built using HTML, CSS, and JavaScript, as part of the ApexPlanet Web Development Internship Task 2.
+A simple and responsive Task Planner web application built using HTML, CSS, and JavaScript.
 
 ## Features
 - 📌 Responsive landing page
